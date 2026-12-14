@@ -23,9 +23,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "Will T. Berriman&#39;s curriculum vitae.",
+        },{id: "nav-resume",
+          title: "Resume",
+          description: "Will T. Berriman&#39;s resume.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -423,56 +423,21 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project/";
-            },},{id: "projects-learning-to-allocate-capacity-constraints-and-kidney-discard-in-deceased-donor-allocation",
+          section: "News",},{id: "projects-learning-to-allocate-capacity-constraints-and-kidney-discard-in-deceased-donor-allocation",
           title: 'Learning to Allocate: Capacity Constraints and Kidney Discard in Deceased Donor Allocation',
           description: "Honors thesis on capacity-aware kidney allocation and organ discard.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/honors_thesis/";
+            },},{id: "projects-system-optimal-traffic-routing-via-reinforcement-learning",
+          title: 'System-Optimal Traffic Routing via Reinforcement Learning',
+          description: "A centralized reinforcement-learning approach to congestion-aware traffic routing.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/system-optimal-traffic-routing/";
+            },},{id: "projects-widening-the-bottleneck-analysis-and-proposals-for-the-spp-interconnection-queue",
+          title: 'Widening the Bottleneck: Analysis and Proposals for the SPP Interconnection Queue',
+          description: "How interconnection-cost uncertainty affects power-project retention.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/widening-the-bottleneck/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
@@ -488,7 +453,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/Berriman__Will_Resume_April_2026.pdf", "_blank");
+          window.open("/assets/pdf/Berriman__Will_Resume_Dec_2026.pdf", "_blank");
         },
       },{
         id: 'social-email',
